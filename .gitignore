@@ -1,0 +1,10 @@
+# Data and Caches
+*.xlsx
+*.csv
+*.pkl
+
+# Models and outputs
+models/
+*.png
+__pycache__/
+*.pyc
